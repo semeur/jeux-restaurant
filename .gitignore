@@ -1,0 +1,16 @@
+# Unity - fichiers générés
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Ll]ogs/
+[Bb]uild/
+[Bb]uilds/
+[Uu]serSettings/
+
+# Visual Studio
+.vs/
+# Archives de build (trop lourdes pour GitHub, limite 100 Mo)
+*.zip
+
+# Programme Windhawk installe par erreur dans le projet
+TextMeshPro Resources/
